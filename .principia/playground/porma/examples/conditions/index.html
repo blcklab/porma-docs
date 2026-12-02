@@ -1,0 +1,26 @@
+<main class="shell">
+  <header class="top">
+    <div>
+      <p class="eyebrow">BLCKLAB / PORMA 0.1.0-rc.3</p>
+      <h1>Conditional Views</h1>
+      <p>Compare conditional mounting with visibility changes.</p>
+    </div>
+    <span class="eyebrow">LIVE COMPONENT</span>
+  </header>
+  <div id="component" aria-label="Rendered Porma component"></div>
+  <p id="status" class="status" role="status" aria-live="polite">Preparing compiler…</p>
+  <section class="editor">
+    <div class="row">
+      <label for="source">Editable .blck source</label>
+      <div class="row">
+        <button id="compile" class="primary" type="button">Compile &amp; run</button>
+        <button id="reset" type="button">Reset source</button>
+        <button id="toggle-code" aria-expanded="false" type="button">Generated JS</button>
+      </div>
+    </div>
+    <textarea id="source" spellcheck="false" rows="10"></textarea>
+    <div id="code-panel" hidden>
+      <pre id="generated" aria-label="Compiler output"></pre>
+    </div>
+  </section>
+</main>

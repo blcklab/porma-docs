@@ -1,0 +1,8 @@
+{
+  "description": "Build and run a reactive mission-control dashboard.",
+  "autoRun": true,
+  "viewport": {
+    "preset": "responsive",
+    "height": 800
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "description": "Compare individual and grouped reactive updates with an effect counter.",
+  "autoRun": true,
+  "viewport": {
+    "preset": "responsive",
+    "height": 800
+  }
+}

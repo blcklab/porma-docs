@@ -1,0 +1,8 @@
+{
+  "description": "Compare conditional mounting with visibility changes.",
+  "autoRun": true,
+  "viewport": {
+    "preset": "responsive",
+    "height": 800
+  }
+}

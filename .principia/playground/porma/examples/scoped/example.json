@@ -1,0 +1,8 @@
+{
+  "description": "Compile isolated styles and inspect generated CSS attributes.",
+  "autoRun": true,
+  "viewport": {
+    "preset": "responsive",
+    "height": 800
+  }
+}

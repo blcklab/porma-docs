@@ -1,0 +1,15 @@
+{
+  "title": "Porma",
+  "description": "Lightweight frontend framework with .blck components and fine-grained reactivity.",
+  "project": {
+    "label": "blcklab/porma",
+    "url": "https://github.com/blcklab/porma"
+  },
+  "ref": "master",
+  "content": {
+    "root": "docs"
+  },
+  "playground": {
+    "manifest": ".principia/playground.json"
+  }
+}

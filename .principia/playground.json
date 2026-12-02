@@ -1,0 +1,119 @@
+{
+  "title": "Porma Playground",
+  "description": "Live .blck compiler and reactive component laboratory.",
+  "defaultPlugin": "porma",
+  "plugins": [
+    {
+      "id": "porma",
+      "label": "Porma Component Studio",
+      "adapter": "dom",
+      "asset": {
+        "provider": "jsdelivr-npm",
+        "package": "@blcklab/porma",
+        "version": "0.1.0-rc.3",
+        "path": "src/index.js"
+      },
+      "imports": [
+        {
+          "id": "compiler",
+          "asset": {
+            "provider": "jsdelivr-npm",
+            "package": "@blcklab/porma-compiler",
+            "version": "0.1.0-rc.3",
+            "path": "src/index.js"
+          }
+        },
+        {
+          "id": "dom",
+          "asset": {
+            "provider": "jsdelivr-npm",
+            "package": "@blcklab/porma",
+            "version": "0.1.0-rc.3",
+            "path": "src/dom/index.js"
+          }
+        }
+      ],
+      "examplesRoot": ".principia/playground/porma/examples",
+      "defaultExample": "studio",
+      "examples": [
+        {
+          "id": "studio",
+          "label": "Component Studio",
+          "description": "Build and run a reactive mission-control dashboard.",
+          "group": "Studio",
+          "order": 10,
+          "viewport": {
+            "preset": "responsive",
+            "height": 800
+          }
+        },
+        {
+          "id": "signals",
+          "label": "Signal Laboratory",
+          "description": "Explore independent reactive values and computed output.",
+          "group": "Reactivity",
+          "order": 20,
+          "viewport": {
+            "preset": "responsive",
+            "height": 800
+          }
+        },
+        {
+          "id": "batch",
+          "label": "Batch & Effects",
+          "description": "Compare individual and grouped reactive updates with an effect counter.",
+          "group": "Reactivity",
+          "order": 30,
+          "viewport": {
+            "preset": "responsive",
+            "height": 800
+          }
+        },
+        {
+          "id": "lists",
+          "label": "Keyed Collections",
+          "description": "Add, remove and reorder a reactive collection.",
+          "group": "Components",
+          "order": 40,
+          "viewport": {
+            "preset": "responsive",
+            "height": 800
+          }
+        },
+        {
+          "id": "conditions",
+          "label": "Conditional Views",
+          "description": "Compare conditional mounting with visibility changes.",
+          "group": "Components",
+          "order": 50,
+          "viewport": {
+            "preset": "responsive",
+            "height": 800
+          }
+        },
+        {
+          "id": "inputs",
+          "label": "Input & Event Studio",
+          "description": "Connect native events to reactive form state.",
+          "group": "Components",
+          "order": 60,
+          "viewport": {
+            "preset": "responsive",
+            "height": 800
+          }
+        },
+        {
+          "id": "scoped",
+          "label": "Scoped Styles",
+          "description": "Compile isolated styles and inspect generated CSS attributes.",
+          "group": "Compiler",
+          "order": 70,
+          "viewport": {
+            "preset": "responsive",
+            "height": 800
+          }
+        }
+      ]
+    }
+  ]
+}

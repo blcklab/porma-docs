@@ -1,0 +1,8 @@
+{
+  "description": "Explore independent reactive values and computed output.",
+  "autoRun": true,
+  "viewport": {
+    "preset": "responsive",
+    "height": 800
+  }
+}
